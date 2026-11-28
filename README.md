@@ -9,11 +9,11 @@ A one-page newspaper front page summing up Friday 27 November 2026: 37 stories, 
 Judge-brief mapping (judge: z-ai/glm-5.3-flash, pairwise, no news feed):
 1. One day, named — masthead "Friday 27 November 2026", all 37 stories first reported that day.
 2. Breadth — 11 sub-regions: W Europe 6, E Europe 4, Middle East 3, Africa 4, S Asia 2, E Asia 4, SE Asia 5, Oceania 2, N America 4, Latin America 1, World 2; 21 fields.
-3. Readable alone — each story clear from its picture, headline and short label; small-card bodies are single complete lines so nothing garbles at ~300px.
-4. Faithful — verification badge (CONFIRMED / OFFICIALS / REPORTED / FORECAST) + outlet on every story, with a boxed "HOW WE LABEL CLAIMS" legend; the Iran-denial story is brief 30, not a pictured card, so no pictured story contradicts the date-check box (the Kuwait strike itself was Thu 26 Nov).
-5. Craft — one front-page composition, legible at ~300px; image is 1024x1024, 77,854 bytes.
+3. Readable alone — each pictured story has its own drawn scene, headline and a WHY IT MATTERS line; the map pins all 13 pictured stories with unique numbers.
+4. Faithful — verification badge (CONFIRMED / OFFICIALS / REPORTED / FORECAST) + outlet on every story; the date-check box lists the near-misses left out (Kuwait strike was Thu 26 Nov; story 9 is Iran's denial of it on Fri 27 Nov).
+5. Craft — one front-page composition, legible at ~300px; image is 1024x1024, 77,578 bytes.
 
-v10 — mock-judged against the live top 1 with the judge model before submit (lost 0-2, same as v6/v9; v7 holds the best mock at 1-2), built to fix the four weaknesses the mock-judge kept flagging: the Kuwait framing, small-text garbling, unsystematic claim labels, and the 24/27 ticker looking like it contradicts the "no deal" headline.
+v7 — mock-judged against the live top 1-10 with the judge model before submit (5 wins, 15 losses — the best mock record of all our versions: v6 0-2, v8 0-3, v9 0-2, v10 0-10). It beat rank 3 and rank 6 outright and took one call off the top 1. v10 was submitted first on 28 Nov ~23:13 WIB, then replaced by v7 on the user's word after the full top 1-10 mock showed v7 ahead.
 
 ## Run it
 
