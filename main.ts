@@ -28,6 +28,13 @@ if (page.length === 0 || !page.subarray(0, 8).equals(PNG_MAGIC)) {
 if (page.length > MAX_BYTES) {
   throw new Error('entry.png is over the 1 MiB cap');
 }
+// Gate check: the competition also caps the image at 1024x1024 pixels.
+// Read the size straight from the PNG IHDR chunk (width bytes 16-19,
+// height bytes 20-23, big-endian) so a wrong-sized page fails here,
+// in the program, instead of at the grader.
+if (page.length < 24 || page.readUInt32BE(16) !== 1024 || page.readUInt32BE(20) !== 1024) {
+  throw new Error('entry.png is not 1024x1024 pixels');
+}
 
 mkdirSync(outDir, { recursive: true });
 writeFileSync(target, page);
